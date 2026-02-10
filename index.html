@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crea tu San Valentín 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Botón de donativo -->
+<button class="support-btn" id="donateBtn">💖</button>
+
+<!-- Modal de donativo -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h3>Apoya este proyecto 💕</h3>
+    <p>Si quieres apoyar este proyecto, puedes hacer tu donativo a la siguiente cuenta:</p>
+    <p><strong>Banco NU Mexico</strong></p>
+    <p><strong>Patricia Hernandez</strong></p>
+    <p><strong>Cuenta: 5101251911015994</strong></p>
+    <p><strong>CLABE: 638180000171752184</strong></p>
+    <input type="text" value="5101251911015994" readonly onclick="this.select(); document.execCommand('copy'); alert('¡Número copiado!')">
+    <button class="primary-btn" onclick="closeModal()">Cerrar</button>
+  </div>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h1>Crea tu San Valentín 💘</h1>
+
+    <form id="form">
+      <input id="from" placeholder="Tu nombre" required>
+      <input id="to" placeholder="Nombre de tu San Valentín" required>
+      <textarea id="message" maxlength="120" placeholder="Escribe tu frase especial…"></textarea>
+      <button type="submit" class="primary-btn">Crear mi sorpresa 💕</button>
+    </form>
+
+    <div id="result" style="display:none;">
+      <p>💌 Tu link de San Valentín:</p>
+      <input id="generatedLink" readonly onclick="this.select(); document.execCommand('copy'); alert('¡Link copiado!')">
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
